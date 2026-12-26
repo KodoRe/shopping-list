@@ -1,6 +1,6 @@
 # 🏪 Pantry
 
-_Auto-generated from the Home Kitchen app — 2026-12-25 00:00 UTC. Do not edit by hand._
+_Auto-generated from the Home Kitchen app — 2026-12-26 00:00 UTC. Do not edit by hand._
 
 **8 items on hand**
 
@@ -11,7 +11,7 @@ _Auto-generated from the Home Kitchen app — 2026-12-25 00:00 UTC. Do not edit 
 - Apples
 
 ### 🥩 Meat & Fish
-- Smoked turkey breast pastrami — ⚠️ **expired 179 days ago**
+- Smoked turkey breast pastrami — ⚠️ **expired 180 days ago**
 - Chicken breast
 
 ### 🥫 Pantry
